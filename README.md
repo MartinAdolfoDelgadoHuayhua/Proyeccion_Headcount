@@ -124,30 +124,7 @@ Ver [methodology.md](reports/methodology.md) para el detalle técnico completo.
 
 La brecha entre escenarios crece con el tiempo, lo que refuerza la importancia de revisar el forecast trimestralmente.
 
----
 
-## 🛠️ Setup
-
-```bash
-# Clonar el repo
-git clone https://github.com/tu-org/workforce-forecast.git
-cd workforce-forecast
-
-# Crear entorno virtual
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
-
-# Instalar dependencias
-pip install -r requirements.txt
-
-# Ejecutar el modelo base
-python src/forecast_engine.py --scenario base --output reports/
-
-# Abrir el dashboard interactivo
-open dashboard/index.html
-```
-
----
 
 ## 📦 Dependencias
 
@@ -176,8 +153,3 @@ Para actualizar los datos históricos, edita los archivos en `/data/` y corre `p
 - El modelo **no captura shocks exógenos** (reestructuras masivas, adquisiciones, cambios regulatorios). Esos deben agregarse manualmente en `eventos_organizacionales.csv`.
 - Las proyecciones de hiring asumen ejecución del plan al **85% de eficiencia** (históricamente el equipo de TA cierra entre 80–90% del plan trimestral).
 - No modela promociones internas entre funciones (tratadas como neutras en el headcount total).
-
----
-
-*Última actualización del modelo: Enero 2025 | Próxima revisión: Abril 2025*  
-*Contacto: people-analytics@empresa.com*
