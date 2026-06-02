@@ -110,8 +110,6 @@ Headcount(t+1) = Headcount(t)
 
 Para las salidas voluntarias usamos un modelo basado en **tasas de supervivencia por cohorte** (similar a churn modeling en SaaS). Cada función tiene su propia curva.
 
-Ver [methodology.md](reports/methodology.md) para el detalle técnico completo.
-
 ---
 
 ## 📈 Escenarios Modelados
@@ -137,14 +135,6 @@ statsmodels >= 0.14
 scikit-learn >= 1.3
 openpyxl >= 3.1
 ```
-
----
-
-## 🤝 Cómo Contribuir
-
-Este modelo está vivo — se actualiza cada trimestre con datos reales. Si encuentras un bug en los cálculos o quieres proponer una mejora al modelo de estacionalidad, abre un issue con el tag `model-improvement`.
-
-Para actualizar los datos históricos, edita los archivos en `/data/` y corre `python src/forecast_engine.py --recalibrate`.
 
 ---
 
